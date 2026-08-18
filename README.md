@@ -1,3 +1,5 @@
+
+
 # grafana-wecaht-alert
 grafana 企业微信 报警系统
 ### 介绍
@@ -6,7 +8,7 @@ grafana 企业微信 报警系统
 ```
     1. export GOPROXY=https://goproxy.io,direct
     2. go mod tidy 
-    3. go build main.go -o wechat-alert
+    3. go build . -o wechat-alert
     4 ./wechat-alert
 ```
 ### 配置请求方式
